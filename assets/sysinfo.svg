@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="332" viewBox="0 0 900 332" role="img" aria-label="Yorick0499 Fastfetch System Profile">
+  <title>yorick@matrix:~$ fastfetch --profile</title>
+  <defs>
+    <radialGradient id="panelBg" cx="25%" cy="48%" r="75%">
+      <stop offset="0%" stop-color="#0D1912"/>
+      <stop offset="100%" stop-color="#080C0A"/>
+    </radialGradient>
+
+    <pattern id="crtLines" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" y="0" fill="#00FF41" fill-opacity="0.025"/>
+      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.22"/>
+    </pattern>
+
+    <filter id="emblemGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="cardClip">
+      <rect x="1" y="1" width="898" height="330" rx="10" ry="10"/>
+    </clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .key {
+      fill: #3FB950;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .sep {
+      fill: #008F11;
+      font-size: 12px;
+    }
+    .val {
+      fill: #D1FFE0;
+      font-size: 12px;
+    }
+    .val-dim {
+      fill: #9FB5A6;
+      font-size: 12px;
+    }
+    .pulse {
+      animation: nodePulse 2.8s ease-in-out infinite;
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 1; }
+      50%      { opacity: 0.35; }
+    }
+    .ring-spin {
+      transform-origin: 148px 156px;
+      animation: slowSpin 38s linear infinite;
+    }
+    @keyframes slowSpin {
+      from { transform: rotate(0deg); }
+      to   { transform: rotate(360deg); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse, .ring-spin { animation: none; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base Panel -->
+    <rect x="0" y="0" width="900" height="332" fill="#0D1117"/>
+    <rect x="0" y="34" width="900" height="298" fill="url(#panelBg)"/>
+
+    <!-- Window Bar -->
+    <rect x="0" y="0" width="900" height="34" fill="#0B120E"/>
+    <line x1="0" y1="34" x2="900" y2="34" stroke="#1B3B2B" stroke-width="1"/>
+    <circle cx="22" cy="17" r="4.5" fill="none" stroke="#3FB950" stroke-width="1.2" opacity="0.65"/>
+    <circle cx="38" cy="17" r="4.5" fill="none" stroke="#FFB000" stroke-width="1.2" opacity="0.65"/>
+    <circle cx="54" cy="17" r="4.5" fill="#00FF41" opacity="0.85"/>
+    <text x="76" y="21" class="mono" font-size="11.5" fill="#8B949E">
+      <tspan fill="#00FF41">yorick@matrix</tspan>:<tspan fill="#58A6FF">~</tspan>$ <tspan fill="#D1FFE0">fastfetch --profile</tspan>
+    </text>
+    <text x="876" y="21" text-anchor="end" class="mono" font-size="10.5" fill="#008F11">SYSINFO v2.4</text>
+
+    <!-- Left Pane: Geometric Retro-CRT Emblem -->
+    <g>
+      <!-- Subtle target grid behind emblem -->
+      <line x1="148" y1="62" x2="148" y2="250" stroke="#1B3B2B" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+      <line x1="54" y1="156" x2="242" y2="156" stroke="#1B3B2B" stroke-width="1" stroke-dasharray="2 5" opacity="0.6"/>
+
+      <!-- Rotating outer dashed telemetry ring -->
+      <circle cx="148" cy="156" r="78" fill="none" stroke="#1B3B2B" stroke-width="1.2" stroke-dasharray="8 6 2 6" class="ring-spin"/>
+
+      <!-- Crisp Hexagon Chassis -->
+      <polygon points="148,88 207,122 207,190 148,224 89,190 89,122" fill="#09120C" stroke="#008F11" stroke-width="1.6"/>
+      <polygon points="148,96 200,126 200,186 148,216 96,186 96,126" fill="none" stroke="#1B3B2B" stroke-width="1"/>
+
+      <!-- Corner technical brackets -->
+      <path d="M 48 80 L 48 68 L 62 68" fill="none" stroke="#3FB950" stroke-width="1.3" opacity="0.7"/>
+      <path d="M 248 80 L 248 68 L 234 68" fill="none" stroke="#3FB950" stroke-width="1.3" opacity="0.7"/>
+      <path d="M 48 232 L 48 244 L 62 244" fill="none" stroke="#3FB950" stroke-width="1.3" opacity="0.7"/>
+      <path d="M 248 232 L 248 244 L 234 244" fill="none" stroke="#3FB950" stroke-width="1.3" opacity="0.7"/>
+
+      <!-- Stylized Geometric "Y" Cyber Sigil (Phosphor Green) -->
+      <g filter="url(#emblemGlow)">
+        <path d="M 118 124 L 148 158 L 178 124" fill="none" stroke="#00FF41" stroke-width="5.5" stroke-linecap="square" stroke-linejoin="miter"/>
+        <line x1="148" y1="158" x2="148" y2="195" stroke="#00FF41" stroke-width="5.5" stroke-linecap="square"/>
+        <!-- Accent neural-node diamonds -->
+        <circle cx="118" cy="124" r="3.5" fill="#D1FFE0"/>
+        <circle cx="178" cy="124" r="3.5" fill="#D1FFE0"/>
+        <circle cx="148" cy="195" r="3.5" fill="#D1FFE0"/>
+        <circle cx="148" cy="158" r="4.5" fill="#FFB000" class="pulse"/>
+      </g>
+
+      <!-- Retro ASCII-style badge caption beneath emblem -->
+      <text x="148" y="268" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#00FF41">[ YORICK // 0499 ]</text>
+      <text x="148" y="286" text-anchor="middle" class="mono" font-size="10" fill="#8B949E">UID: 116315707 · SINCE 2022</text>
+
+      <!-- Mini equalizer / signal strength bar -->
+      <g transform="translate(106, 298)">
+        <rect x="0"  y="6" width="6" height="8" fill="#008F11"/>
+        <rect x="10" y="4" width="6" height="10" fill="#008F11"/>
+        <rect x="20" y="2" width="6" height="12" fill="#3FB950"/>
+        <rect x="30" y="0" width="6" height="14" fill="#00FF41"/>
+        <rect x="40" y="3" width="6" height="11" fill="#3FB950"/>
+        <rect x="50" y="1" width="6" height="13" fill="#00FF41"/>
+        <rect x="60" y="5" width="6" height="9" fill="#008F11"/>
+        <rect x="70" y="2" width="6" height="12" fill="#3FB950"/>
+        <rect x="80" y="6" width="6" height="8" fill="#1B3B2B"/>
+      </g>
+    </g>
+
+    <!-- Vertical Divider -->
+    <line x1="292" y1="54" x2="292" y2="312" stroke="#1B3B2B" stroke-width="1" stroke-dasharray="3 4"/>
+
+    <!-- Right Pane: Fastfetch System Metadata -->
+    <g class="mono">
+      <!-- Identity Header -->
+      <text x="322" y="72" font-size="14" font-weight="700" fill="#00FF41">yorick<tspan fill="#8B949E">@</tspan>matrix</text>
+      <text x="454" y="72" font-size="11" fill="#58A6FF">[x86_64 · Linux]</text>
+      <line x1="322" y1="82" x2="866" y2="82" stroke="#1B3B2B" stroke-width="1"/>
+      <line x1="322" y1="82" x2="438" y2="82" stroke="#008F11" stroke-width="1.5"/>
+
+      <!-- Row 1: Operator -->
+      <text x="322" y="106" class="key">OPERATOR</text>
+      <text x="408" y="106" class="sep">::</text>
+      <text x="430" y="106" class="val">Kacper Rzońca <tspan class="val-dim">(Yorick0499)</tspan></text>
+
+      <!-- Row 2: Role -->
+      <text x="322" y="129" class="key">ROLE</text>
+      <text x="408" y="129" class="sep">::</text>
+      <text x="430" y="129" class="val">Data Science (MSc) Graduate · Python Developer</text>
+
+      <!-- Row 3: OS / Env -->
+      <text x="322" y="152" class="key">OS / ENV</text>
+      <text x="408" y="152" class="sep">::</text>
+      <text x="430" y="152" class="val">Ubuntu Linux · Docker · GitHub Actions · Proton</text>
+
+      <!-- Row 4: Core Stack -->
+      <text x="322" y="175" class="key">STACK</text>
+      <text x="408" y="175" class="sep">::</text>
+      <text x="430" y="175" class="val">Python · XGBoost · scikit-learn · Django · Flask · SQL</text>
+
+      <!-- Row 5: Data & AI -->
+      <text x="322" y="198" class="key">FOCUS</text>
+      <text x="408" y="198" class="sep">::</text>
+      <text x="430" y="198" class="val">ML Models · Agentic AI · Web Scraping · Databases</text>
+
+      <!-- Row 6: Active Build -->
+      <text x="322" y="221" class="key">BUILDING</text>
+      <text x="408" y="221" class="sep">::</text>
+      <text x="430" y="221" class="val">Ore &amp; Empire <tspan class="val-dim">(Gothic-inspired browser MMORPG)</tspan></text>
+
+      <!-- Row 7: Modding & Community -->
+      <text x="322" y="244" class="key">MODDING</text>
+      <text x="408" y="244" class="sep">::</text>
+      <text x="430" y="244" class="val">Quest Designer (Golden Gate 2) · Gothic Linux Guide</text>
+
+      <!-- Row 8: Status -->
+      <text x="322" y="267" class="key">STATUS</text>
+      <text x="408" y="267" class="sep">::</text>
+      <circle cx="436" cy="263" r="4" fill="#00FF41" class="pulse"/>
+      <text x="448" y="267" font-size="12" fill="#00FF41">ACTIVE</text>
+      <text x="502" y="267" font-size="12" fill="#9FB5A6">— Open-source, ML &amp; automation pipelines</text>
+
+      <!-- Terminal Palette Swatches (classic fastfetch touch) -->
+      <line x1="322" y1="286" x2="866" y2="286" stroke="#1B3B2B" stroke-width="1"/>
+      <text x="322" y="307" font-size="10.5" fill="#8B949E">PALETTE</text>
+      <g transform="translate(430, 295)">
+        <rect x="0"   y="0" width="24" height="14" rx="2" fill="#090D0B" stroke="#1B3B2B" stroke-width="1"/>
+        <rect x="28"  y="0" width="24" height="14" rx="2" fill="#1B3B2B"/>
+        <rect x="56"  y="0" width="24" height="14" rx="2" fill="#008F11"/>
+        <rect x="84"  y="0" width="24" height="14" rx="2" fill="#3FB950"/>
+        <rect x="112" y="0" width="24" height="14" rx="2" fill="#00FF41"/>
+        <rect x="140" y="0" width="24" height="14" rx="2" fill="#FFB000"/>
+        <rect x="168" y="0" width="24" height="14" rx="2" fill="#58A6FF"/>
+        <rect x="196" y="0" width="24" height="14" rx="2" fill="#D1FFE0"/>
+      </g>
+      <text x="866" y="307" text-anchor="end" font-size="10.5" fill="#008F11">CRT-P31</text>
+    </g>
+
+    <!-- Subtle Scanline Overlay -->
+    <rect x="0" y="34" width="900" height="298" fill="url(#crtLines)"/>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="898" height="330" rx="10" ry="10" fill="none" stroke="#1B3B2B" stroke-width="1.5"/>
+</svg>

@@ -1,257 +1,178 @@
-<div align="center">
+<p align="center">
+  <img src="assets/hero-matrix.svg" width="100%" alt="YORICK0499 — Retro-CRT Matrix Terminal"/>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,100:00FF41&height=160&section=header&text=Yorick0499&fontColor=00FF41&fontSize=48&fontAlignY=38&animation=fadeIn" width="100%" alt="Yorick0499"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3200&pause=1400&color=00FF41&background=00000000&center=true&vCenter=true&width=650&lines=Data+Science+MSc+graduate;Open-source+and+Linux+enthusiast;Data+Science+%7C+Machine+Learning;Quest+designer+%7C+Gothic+Linux+Guide+creator" alt="Profile introduction"/>
-
-<br>
-
-<img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=00FF41" alt="Linux"/>
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF41" alt="Python"/>
-<img src="https://img.shields.io/badge/Open_Source-000000?style=flat-square&logo=github&logoColor=00FF41" alt="Open Source"/>
-
-</div>
+<p align="center">
+  <img src="assets/sysinfo.svg" width="100%" alt="yorick@matrix fastfetch system profile"/>
+</p>
 
 ---
 
-## `01` — About Me
+### `0x01` // ACTIVE MODULES — `/srv/projects`
 
-```bash
-~/profile $ cat about_me.txt
+```text
+MODULE                        DOMAIN         PRIMARY STACK                     STATUS
+----------------------------  -------------  --------------------------------  --------
+ore-and-empire                MMO / Web      Django · PostgreSQL · Docker      [ACTIVE]
+feed-agent-ai                 Agentic AI     NVIDIA Nemotron · Supabase        [DEPLOY]
+nba-games-predictor           ML / Sports    XGBoost · scikit-learn · Flask    [MODEL]
+nutriscore-food-classifier    ML / Nutrition scikit-learn · Pandas             [MODEL]
+auto-sky-logger               Data Pipeline  MongoDB · IMGW API · GH Actions   [CRON]
+otomoto-bot                   Automation     Playwright · BeautifulSoup4       [BOT]
+gothic-linux-guide            Linux / Docs   Ubuntu · Proton · GitHub Pages    [LIVE]
+golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    [MOD]
 ```
 
-```diff
-+ Data Science MSc graduate
-+ Open-source and Linux enthusiast
-+ Working on data science, machine learning, data scraping and database projects
-+ Quest designer in Golden Gate 2: Goddess Heart
-+ Creator of Gothic Linux Guide
-```
+<details>
+<summary><code>[▸] ./inspect ore-and-empire</code> — Gothic-inspired Text Browser MMORPG</summary>
 
-<br>
+> **Ore & Empire: Colony Chronicles** — Persistent text-based browser MMORPG inspired by *Gothic I* & *Gothic II: Night of the Raven*, built as an old-school browser MMO with player communities, character progression, equipment, and rule-based NPC bots.
+>
+> - **Stack:** `Python` · `Django 6` · `PostgreSQL (psycopg)` · `Gunicorn` · `WhiteNoise` · `Docker` · `NumPy / Pandas`
+> - **Source:** [github.com/Yorick0499/ore-and-empire](https://github.com/Yorick0499/ore-and-empire)
 
-## `02` — Featured Projects
+</details>
 
-### Data Science
+<details>
+<summary><code>[▸] ./inspect feed-agent-ai</code> — Autonomous RSS News &amp; Discord Agent</summary>
 
-```bash
-~/projects/data_science $ ls
-```
+> **RSS Agent AI** — Automated RSS monitoring agent that ingests news feeds, analyzes content using **NVIDIA Nemotron**, persists structured insights in **Supabase**, and delivers enriched alerts to **Discord**.
+>
+> - **Stack:** `Python` · `NVIDIA Nemotron` · `Supabase` · `discord.py` · `aiohttp` · `BeautifulSoup4`
+> - **Source:** [github.com/Yorick0499/feed-agent-ai](https://github.com/Yorick0499/feed-agent-ai)
 
-<table>
-<tr>
-<td width="50%" valign="top">
+</details>
 
-#### Otomoto Scraper Bot
+<details>
+<summary><code>[▸] ./inspect nba-games-predictor</code> — XGBoost Match Outcome &amp; Score Predictor</summary>
 
-Automatically monitors and fetches new vehicle offers from OtoMoto.pl.
+> **NBA Games Predictor** — Experimental machine learning web app that predicts NBA team scores and match outcomes from historical season statistics and recent team performance using an **XGBoost** regression model.
+>
+> - **Stack:** `Python` · `XGBoost` · `scikit-learn` · `Flask` · `Pandas / NumPy` · `pytest`
+> - **Source:** [github.com/Yorick0499/nba-games-predictor](https://github.com/Yorick0499/nba-games-predictor)
 
-<br>
+</details>
 
-<div align="center">
-<a href="https://github.com/Yorick0499/otomoto-bot">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-</div>
+<details>
+<summary><code>[▸] ./inspect nutriscore-food-classifier</code> — Nutritional Label ML Classifier</summary>
 
-</td>
-<td width="50%" valign="top">
+> **NutriScore Food Classifier** — Classifies food products using a custom NutriScore rating system, predicting nutritional grade labels from macronutrient profiles (proteins, fats, and related nutritional features).
+>
+> - **Stack:** `Python` · `scikit-learn` · `Pandas` · `Matplotlib`
+> - **Source:** [github.com/Yorick0499/NutriScore-Food-Classifier](https://github.com/Yorick0499/NutriScore-Food-Classifier)
 
-#### Auto Sky Logger
+</details>
 
-Automatically collects weather data from the IMGW API for chosen location and stores it in MongoDB. Runs periodically using GitHub Actions.
+<details>
+<summary><code>[▸] ./inspect auto-sky-logger</code> — Scheduled IMGW Weather ETL to MongoDB</summary>
 
-<br>
+> **Auto Sky Logger** — Automated weather telemetry collector that fetches meteorological measurements from the **IMGW API** for chosen locations, stores time-series records in **MongoDB**, and runs on a schedule via **GitHub Actions**.
+>
+> - **Stack:** `Python` · `MongoDB (PyMongo)` · `IMGW API` · `GitHub Actions`
+> - **Source:** [github.com/Yorick0499/Auto-Sky-Logger](https://github.com/Yorick0499/Auto-Sky-Logger)
 
-<div align="center">
-<a href="https://github.com/Yorick0499/WeatherDB">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-</div>
+</details>
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><code>[▸] ./inspect otomoto-bot</code> — Automated Vehicle Listing Monitor</summary>
 
-#### NutriScore Food Classifier
+> **Otomoto Scraper Bot** — Monitors and fetches newly published vehicle offers from OtoMoto.pl with structured terminal output and automated browser scraping.
+>
+> - **Stack:** `Python` · `Playwright` · `BeautifulSoup4` · `Pandas / NumPy` · `Rich`
+> - **Source:** [github.com/Yorick0499/otomoto-bot](https://github.com/Yorick0499/otomoto-bot)
 
-Classifies food products using a custom NutriScore system. An ML model predicts NutriScore labels based on protein, fat, and other nutritional data.
+</details>
 
-<br>
+<details>
+<summary><code>[▸] ./inspect gothic-linux-guide</code> — Ubuntu &amp; Proton Setup Docs for Gothic I/II</summary>
 
-<div align="center">
-<a href="https://github.com/Yorick0499/NutriScore-Food-Classifier">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-</div>
+> **Gothic Linux Guide** — Step-by-step installation guide for running *Gothic I* and *Gothic II* on **Ubuntu** via **Proton**, covering clean installations alongside community mods.
+>
+> - **Live Guide:** [yorick0499.github.io/gothic-linux-guide](https://yorick0499.github.io/gothic-linux-guide/)
+> - **Source:** [github.com/Yorick0499/gothic-linux-guide](https://github.com/Yorick0499/gothic-linux-guide)
 
-</td>
-<td width="50%" valign="top">
+</details>
 
-#### NBA Games Predictor
+<details>
+<summary><code>[▸] ./inspect golden-gate-2</code> — Quest Design for Gothic II: Night of the Raven</summary>
 
-Predicts NBA game outcomes using historical season data with an XGBoost model.
+> **Golden Gate 2: Goddess Heart** — Non-commercial total-conversion modification for *Gothic II: Night of the Raven*. Contributed as a **Quest Designer**.
+>
+> - **Website:** [goldengatemod.com/en/golden-gate-2](https://goldengatemod.com/en/golden-gate-2)
 
-<br>
-
-<div align="center">
-<a href="https://github.com/Yorick0499/nba-games-predictor">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-</div>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<br>
-
-### Agentic AI
-
-```bash
-~/projects/agentic-ai $ ls
-```
-
-<table>
-<tr>
-<td width="100%" valign="top">
-
-#### RSS Agent AI
-
-An automated RSS monitoring agent that collects news, analyzes its content with NVIDIA Nemotron, stores structured results in Supabase, and delivers enriched notifications to Discord.
-
-<br>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00FF41" alt="Python"/>
-<img src="https://img.shields.io/badge/NVIDIA_Nemotron-000000?style=flat-square&logo=nvidia&logoColor=00FF41" alt="NVIDIA Nemotron"/>
-<img src="https://img.shields.io/badge/Supabase-000000?style=flat-square&logo=supabase&logoColor=00FF41" alt="Supabase"/>
-<img src="https://img.shields.io/badge/Discord_Bot-000000?style=flat-square&logo=discord&logoColor=00FF41" alt="Discord Bot"/>
-
-<br><br>
-
-<a href="https://github.com/Yorick0499/feed-agent-ai">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-
-</div>
-
-</td>
-</tr>
-</table>
-
-
-### Modding
-
-```bash
-~/projects/modding $ ls
-```
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### Golden Gate 2: Goddess Heart
-
-Non-commercial mod for *Gothic II: Night of the Raven*. Contributed as a quest designer.
-
-<br>
-
-<div align="center">
-<a href="https://goldengatemod.com/en/golden-gate-2">
-<img src="https://img.shields.io/badge/VIEW_WEBSITE-00FF41?style=for-the-badge&logo=firefox-browser&logoColor=00FF41&labelColor=080808" alt="View website"/>
-</a>
-</div>
-
-</td>
-<td width="50%" valign="top">
-
-#### Gothic Linux Guide
-
-Step-by-step guide to install Gothic I/II on Ubuntu using Proton, with separate instructions for clean installations and various mods.
-
-<br>
-
-<div align="center">
-<a href="https://yorick0499.github.io/gothic-linux-guide/">
-<img src="https://img.shields.io/badge/VIEW_WEBSITE-00FF41?style=for-the-badge&logo=firefox-browser&logoColor=00FF41&labelColor=080808" alt="View website"/>
-</a>
-</div>
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-#### Ore & Empire: Colony Chronicles
-
-Text-based browser MMORPG inspired by the cult-classic game Gothic. It is basically Gothic moved entirely into an old-school browser MMO format! :D
-
-<br>
-
-<div align="center">
-<a href="https://github.com/Yorick0499/ore-and-empire">
-<img src="https://img.shields.io/badge/VIEW_REPOSITORY-00FF41?style=for-the-badge&logo=github&logoColor=00FF41&labelColor=080808" alt="View repository"/>
-</a>
-</div>
-
-</td>
-</tr>
-</table>
-
-<br>
+</details>
 
 ---
 
-## `03` — Contact
+### `0x02` // TECHNICAL ARSENAL — `/usr/bin/stack`
 
-```bash
-~/profile $ ./contact.sh
+```text
+/usr/bin/stack
+├── languages/
+│   ├── python          # primary — ML, backend, scraping, automation
+│   ├── sql             # PostgreSQL / Supabase relational modeling
+│   ├── bash            # Linux shell scripting & tooling
+│   └── web             # HTML, CSS, JavaScript
+├── data-science-ml/
+│   ├── xgboost         # gradient boosting & tabular prediction
+│   ├── scikit-learn    # classification, feature pipelines, evaluation
+│   ├── pandas-numpy    # data wrangling & numerical computing
+│   └── matplotlib      # exploratory visualization
+├── ai-automation/
+│   ├── nvidia-nemotron # LLM-powered feed analysis & enrichment
+│   ├── playwright      # headless browser automation & scraping
+│   ├── beautifulsoup4  # HTML/RSS parsing
+│   └── discord-py      # async bot delivery & notifications
+├── backend-storage/
+│   ├── django-flask    # web apps, REST endpoints, browser MMO engine
+│   ├── postgresql      # Supabase & psycopg production schemas
+│   └── mongodb         # PyMongo time-series & telemetry logging
+└── linux-ops/
+    ├── ubuntu-linux    # daily driver, Proton / Wine gaming & modding
+    ├── docker          # containerized deployments (Gunicorn/WhiteNoise)
+    └── github-actions  # scheduled ETL jobs & CI automation
 ```
 
-You can reach me through the following channels:
+---
 
-<br>
+### `0x03` // LIVE TELEMETRY &amp; SYSTEM LOGS
 
-<table>
-<tr>
-<td align="center" width="50%">
+<p align="center">
+  <img src="assets/telemetry.svg" width="100%" alt="Live GitHub Telemetry Dashboard"/>
+</p>
 
-**Discord**
+`yorick@matrix:~$ tail -n 5 /var/log/github.log`
 
-`yorick0405`
+<!-- LOG:START -->
+```log
+[2026-12-13 23:51] PR   -> ore-and-empire :: opened #219 (codex/g2nk-content-expansion)
+[2026-11-30 14:31] PUSH -> ore-and-empire :: pushed to main @ 9f559de
+[2026-11-30 14:30] PR   -> ore-and-empire :: merged #211 (codex/max-persona-playtest)
+[2026-11-30 14:03] PR   -> ore-and-empire :: opened #211 (codex/max-persona-playtest)
+[2026-11-30 10:21] PUSH -> ore-and-empire :: pushed to main @ 44230b4
+```
+<!-- LOG:END -->
 
-<br>
+---
 
-<a href="https://discord.com/users/690654432312164486">
-<img src="https://img.shields.io/badge/CONTACT_ON_DISCORD-00FF41?style=for-the-badge&logo=discord&logoColor=00FF41&labelColor=080808" alt="Discord"/>
-</a>
+### `0x04` // COMM CHANNELS &amp; EOF
 
-</td>
-<td align="center" width="50%">
+```text
+PROTOCOL   HANDLE / ENDPOINT
+---------  --------------------------------------------------------
+DISCORD    yorick0405
+REDDIT     u/Yorick0499
+WEB        https://yorick0499.github.io/gothic-linux-guide/
+```
 
-**Reddit**
+<p align="center">
+  <a href="https://discord.com/users/690654432312164486"><code>[ DISCORD :: yorick0405 ]</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://www.reddit.com/user/Yorick0499/"><code>[ REDDIT :: u/Yorick0499 ]</code></a>
+  &nbsp;·&nbsp;
+  <a href="https://yorick0499.github.io/gothic-linux-guide/"><code>[ WEB :: gothic-linux-guide ]</code></a>
+</p>
 
-`Yorick0499`
-
-<br>
-
-<a href="https://www.reddit.com/user/Yorick0499/">
-<img src="https://img.shields.io/badge/FIND_ME_ON_REDDIT-00FF41?style=for-the-badge&logo=reddit&logoColor=00FF41&labelColor=080808" alt="Reddit"/>
-</a>
-
-</td>
-</tr>
-</table>
-
-<br>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,100:000000&height=100&section=footer" width="100%" alt="Footer"/>
-
-</div>
+<p align="center">
+  <img src="assets/footer-cursor.svg" width="100%" alt="yorick@matrix exit 0 terminal footer"/>
+</p>

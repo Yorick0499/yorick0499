@@ -1,0 +1,48 @@
+name: Update Profile Telemetry
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-telemetry
+  cancel-in-progress: false
+
+jobs:
+  update-telemetry:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate telemetry SVG and README activity logs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: |
+          python3 scripts/update_telemetry.py
+
+      - name: Validate generated SVGs
+        run: |
+          python3 -c "import glob, xml.etree.ElementTree as ET; [ET.parse(p) for p in glob.glob('assets/*.svg')]; print('All SVGs are valid XML.')"
+
+      - name: Commit and push if changes exist
+        run: |
+          if git diff --quiet assets/telemetry.svg README.md; then
+            echo "No telemetry or log changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg README.md
+          git commit -m "chore(telemetry): update GitHub metrics and activity log"
+          git push

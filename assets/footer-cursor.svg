@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="58" viewBox="0 0 900 58" role="img" aria-label="Terminal Footer Prompt">
+  <title>yorick@matrix:~$ logout</title>
+  <defs>
+    <pattern id="footerScan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="1" y="0" fill="#00FF41" fill-opacity="0.03"/>
+      <rect width="4" height="1" y="2" fill="#000000" fill-opacity="0.22"/>
+    </pattern>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="898" height="56" rx="8" ry="8"/>
+    </clipPath>
+  </defs>
+  <style><![CDATA[
+    .mono {
+      font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    .blink {
+      animation: curBlink 1.05s steps(1, end) infinite;
+    }
+    @keyframes curBlink {
+      0%, 49%  { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .blink { animation: none; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#footerClip)">
+    <rect x="0" y="0" width="900" height="58" fill="#090D0B"/>
+    <text x="24" y="34" class="mono" font-size="13">
+      <tspan fill="#00FF41" font-weight="700">yorick@matrix</tspan><tspan fill="#8B949E">:</tspan><tspan fill="#58A6FF">~</tspan><tspan fill="#8B949E">$ </tspan><tspan fill="#D1FFE0">exit 0</tspan><tspan fill="#008F11">  # EOF — SIGNAL NOMINAL </tspan><tspan fill="#00FF41" class="blink">█</tspan>
+    </text>
+    <text x="876" y="34" text-anchor="end" class="mono" font-size="11" fill="#3FB950">[ CONNECTION OPEN ]</text>
+    <rect x="0" y="0" width="900" height="58" fill="url(#footerScan)"/>
+  </g>
+  <rect x="1" y="1" width="898" height="56" rx="8" ry="8" fill="none" stroke="#1B3B2B" stroke-width="1.5"/>
+</svg>
