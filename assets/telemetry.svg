@@ -74,14 +74,14 @@
       <rect x="0" y="0" width="198" height="74" rx="6" fill="#0B130E" stroke="#1B3B2B" stroke-width="1"/>
       <line x1="0" y1="0" x2="36" y2="0" stroke="#00FF41" stroke-width="2"/>
       <text x="14" y="21" class="mono" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="0.8">COMMITS (1Y)</text>
-      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">451</text>
+      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">452</text>
       <text x="186" y="64" text-anchor="end" class="mono" font-size="9.5" fill="#3FB950" opacity="0.75">CODE VELOCITY</text>
     </g>
     <g transform="translate(675, 54)">
       <rect x="0" y="0" width="198" height="74" rx="6" fill="#0B130E" stroke="#1B3B2B" stroke-width="1"/>
       <line x1="0" y1="0" x2="36" y2="0" stroke="#58A6FF" stroke-width="2"/>
       <text x="14" y="21" class="mono" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="0.8">CONTRIBS (1Y)</text>
-      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#58A6FF">657</text>
+      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#58A6FF">658</text>
       <text x="186" y="64" text-anchor="end" class="mono" font-size="9.5" fill="#3FB950" opacity="0.75">ANNUAL PULSE</text>
     </g>
 
@@ -92,21 +92,21 @@
     <g class="mono">
       <text x="42" y="192" font-size="11.5" font-weight="600" fill="#D1FFE0">Python</text>
       <rect x="148" y="182" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="183" width="245.9" height="9" rx="1.5" fill="#00FF41" class="bar-grow"/>
-      <text x="480" y="192" text-anchor="end" font-size="11" font-weight="700" fill="#00FF41">89.1%</text>
-      <text x="548" y="192" text-anchor="end" font-size="10.5" fill="#8B949E">2.19 MB</text>
+      <rect x="149" y="183" width="246.1" height="9" rx="1.5" fill="#00FF41" class="bar-grow"/>
+      <text x="480" y="192" text-anchor="end" font-size="11" font-weight="700" fill="#00FF41">89.2%</text>
+      <text x="548" y="192" text-anchor="end" font-size="10.5" fill="#8B949E">2.21 MB</text>
     </g>
     <g class="mono">
       <text x="42" y="218" font-size="11.5" font-weight="600" fill="#D1FFE0">HTML</text>
       <rect x="148" y="208" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="209" width="21.7" height="9" rx="1.5" fill="#3FB950" class="bar-grow"/>
-      <text x="480" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#3FB950">7.9%</text>
+      <rect x="149" y="209" width="21.6" height="9" rx="1.5" fill="#3FB950" class="bar-grow"/>
+      <text x="480" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#3FB950">7.8%</text>
       <text x="548" y="218" text-anchor="end" font-size="10.5" fill="#8B949E">198.5 KB</text>
     </g>
     <g class="mono">
       <text x="42" y="244" font-size="11.5" font-weight="600" fill="#D1FFE0">CSS</text>
       <rect x="148" y="234" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="235" width="5.2" height="9" rx="1.5" fill="#58A6FF" class="bar-grow"/>
+      <rect x="149" y="235" width="5.1" height="9" rx="1.5" fill="#58A6FF" class="bar-grow"/>
       <text x="480" y="244" text-anchor="end" font-size="11" font-weight="700" fill="#58A6FF">1.9%</text>
       <text x="548" y="244" text-anchor="end" font-size="10.5" fill="#8B949E">47.1 KB</text>
     </g>
@@ -134,7 +134,7 @@
       <text x="858" y="192" text-anchor="end" fill="#00FF41" font-weight="700">Python</text>
 
       <text x="598" y="216" fill="#8B949E">ACTIVE REPO</text>
-      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">ore-and-empire</text>
+      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">yorick0499</text>
 
       <text x="598" y="240" fill="#8B949E">LAST PUSH</text>
       <text x="858" y="240" text-anchor="end" fill="#FFB000">2026-12-14</text>
