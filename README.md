@@ -145,11 +145,11 @@ golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    
 
 <!-- LOG:START -->
 ```log
-[2026-12-13 23:51] PR   -> ore-and-empire :: opened #219 (codex/g2nk-content-expansion)
-[2026-11-30 14:31] PUSH -> ore-and-empire :: pushed to main @ 9f559de
-[2026-11-30 14:30] PR   -> ore-and-empire :: merged #211 (codex/max-persona-playtest)
-[2026-11-30 14:03] PR   -> ore-and-empire :: opened #211 (codex/max-persona-playtest)
-[2026-11-30 10:21] PUSH -> ore-and-empire :: pushed to main @ 44230b4
+[2026-12-14 17:41] PR   -> ore-and-empire :: opened #220 (codex/nk-jewelry-sets)
+[2026-12-14 00:32] DEL  -> ore-and-empire :: deleted branch 'codex/g2nk-content-expansion'
+[2026-12-14 00:31] PUSH -> ore-and-empire :: pushed to main @ daf4652
+[2026-12-14 00:31] PR   -> ore-and-empire :: merged #219 (codex/g2nk-content-expansion)
+[2026-12-14 00:09] PUSH -> yorick0499 :: pushed to main @ 94d9300
 ```
 <!-- LOG:END -->
 
