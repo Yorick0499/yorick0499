@@ -134,10 +134,10 @@
       <text x="858" y="192" text-anchor="end" fill="#00FF41" font-weight="700">Python</text>
 
       <text x="598" y="216" fill="#8B949E">ACTIVE REPO</text>
-      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">phishguard-ai</text>
+      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">yorick0499</text>
 
       <text x="598" y="240" fill="#8B949E">LAST PUSH</text>
-      <text x="858" y="240" text-anchor="end" fill="#FFB000">2026-12-17</text>
+      <text x="858" y="240" text-anchor="end" fill="#FFB000">2026-12-18</text>
 
       <text x="598" y="264" fill="#8B949E">FOLLOWERS</text>
       <text x="858" y="264" text-anchor="end" fill="#58A6FF">2</text>
@@ -146,7 +146,7 @@
       <text x="858" y="288" text-anchor="end" fill="#3FB950">Since 2022</text>
 
       <line x1="598" y1="296" x2="858" y2="296" stroke="#1B3B2B" stroke-width="1"/>
-      <text x="598" y="308" font-size="9.5" fill="#6E7681">LAST EVENT: 2026-12-17 18:30 UTC</text>
+      <text x="598" y="308" font-size="9.5" fill="#6E7681">LAST EVENT: 2026-12-17 22:44 UTC</text>
     </g>
 
     <!-- Scanline Overlay -->
