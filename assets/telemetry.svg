@@ -60,7 +60,7 @@
       <rect x="0" y="0" width="198" height="74" rx="6" fill="#0B130E" stroke="#1B3B2B" stroke-width="1"/>
       <line x1="0" y1="0" x2="36" y2="0" stroke="#00FF41" stroke-width="2"/>
       <text x="14" y="21" class="mono" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="0.8">PUBLIC REPOS</text>
-      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">13</text>
+      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">14</text>
       <text x="186" y="64" text-anchor="end" class="mono" font-size="9.5" fill="#3FB950" opacity="0.75">OWNED REPOS</text>
     </g>
     <g transform="translate(243, 54)">
@@ -74,14 +74,14 @@
       <rect x="0" y="0" width="198" height="74" rx="6" fill="#0B130E" stroke="#1B3B2B" stroke-width="1"/>
       <line x1="0" y1="0" x2="36" y2="0" stroke="#00FF41" stroke-width="2"/>
       <text x="14" y="21" class="mono" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="0.8">COMMITS (1Y)</text>
-      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">456</text>
+      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#00FF41">466</text>
       <text x="186" y="64" text-anchor="end" class="mono" font-size="9.5" fill="#3FB950" opacity="0.75">CODE VELOCITY</text>
     </g>
     <g transform="translate(675, 54)">
       <rect x="0" y="0" width="198" height="74" rx="6" fill="#0B130E" stroke="#1B3B2B" stroke-width="1"/>
       <line x1="0" y1="0" x2="36" y2="0" stroke="#58A6FF" stroke-width="2"/>
       <text x="14" y="21" class="mono" font-size="10" font-weight="700" fill="#8B949E" letter-spacing="0.8">CONTRIBS (1Y)</text>
-      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#58A6FF">663</text>
+      <text x="14" y="50" class="mono" font-size="24" font-weight="700" fill="#58A6FF">674</text>
       <text x="186" y="64" text-anchor="end" class="mono" font-size="9.5" fill="#3FB950" opacity="0.75">ANNUAL PULSE</text>
     </g>
 
@@ -92,37 +92,37 @@
     <g class="mono">
       <text x="42" y="192" font-size="11.5" font-weight="600" fill="#D1FFE0">Python</text>
       <rect x="148" y="182" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="183" width="246.5" height="9" rx="1.5" fill="#00FF41" class="bar-grow"/>
-      <text x="480" y="192" text-anchor="end" font-size="11" font-weight="700" fill="#00FF41">89.3%</text>
-      <text x="548" y="192" text-anchor="end" font-size="10.5" fill="#8B949E">2.25 MB</text>
+      <rect x="149" y="183" width="243.7" height="9" rx="1.5" fill="#00FF41" class="bar-grow"/>
+      <text x="480" y="192" text-anchor="end" font-size="11" font-weight="700" fill="#00FF41">88.3%</text>
+      <text x="548" y="192" text-anchor="end" font-size="10.5" fill="#8B949E">2.50 MB</text>
     </g>
     <g class="mono">
       <text x="42" y="218" font-size="11.5" font-weight="600" fill="#D1FFE0">HTML</text>
       <rect x="148" y="208" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="209" width="21.3" height="9" rx="1.5" fill="#3FB950" class="bar-grow"/>
-      <text x="480" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#3FB950">7.7%</text>
+      <rect x="149" y="209" width="18.9" height="9" rx="1.5" fill="#3FB950" class="bar-grow"/>
+      <text x="480" y="218" text-anchor="end" font-size="11" font-weight="700" fill="#3FB950">6.8%</text>
       <text x="548" y="218" text-anchor="end" font-size="10.5" fill="#8B949E">198.6 KB</text>
     </g>
     <g class="mono">
-      <text x="42" y="244" font-size="11.5" font-weight="600" fill="#D1FFE0">CSS</text>
+      <text x="42" y="244" font-size="11.5" font-weight="600" fill="#D1FFE0">TypeScript</text>
       <rect x="148" y="234" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="235" width="5.0" height="9" rx="1.5" fill="#58A6FF" class="bar-grow"/>
-      <text x="480" y="244" text-anchor="end" font-size="11" font-weight="700" fill="#58A6FF">1.8%</text>
-      <text x="548" y="244" text-anchor="end" font-size="10.5" fill="#8B949E">47.1 KB</text>
+      <rect x="149" y="235" width="5.4" height="9" rx="1.5" fill="#58A6FF" class="bar-grow"/>
+      <text x="480" y="244" text-anchor="end" font-size="11" font-weight="700" fill="#58A6FF">2.0%</text>
+      <text x="548" y="244" text-anchor="end" font-size="10.5" fill="#8B949E">56.7 KB</text>
     </g>
     <g class="mono">
-      <text x="42" y="270" font-size="11.5" font-weight="600" fill="#D1FFE0">JavaScript</text>
+      <text x="42" y="270" font-size="11.5" font-weight="600" fill="#D1FFE0">CSS</text>
       <rect x="148" y="260" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
-      <rect x="149" y="261" width="4.0" height="9" rx="1.5" fill="#FFB000" class="bar-grow"/>
-      <text x="480" y="270" text-anchor="end" font-size="11" font-weight="700" fill="#FFB000">1.0%</text>
-      <text x="548" y="270" text-anchor="end" font-size="10.5" fill="#8B949E">25.7 KB</text>
+      <rect x="149" y="261" width="4.5" height="9" rx="1.5" fill="#FFB000" class="bar-grow"/>
+      <text x="480" y="270" text-anchor="end" font-size="11" font-weight="700" fill="#FFB000">1.6%</text>
+      <text x="548" y="270" text-anchor="end" font-size="10.5" fill="#8B949E">47.2 KB</text>
     </g>
     <g class="mono">
-      <text x="42" y="296" font-size="11.5" font-weight="600" fill="#D1FFE0">Shell</text>
+      <text x="42" y="296" font-size="11.5" font-weight="600" fill="#D1FFE0">JavaScript</text>
       <rect x="148" y="286" width="276" height="11" rx="2" fill="#0C1710" stroke="#1B3B2B" stroke-width="1"/>
       <rect x="149" y="287" width="4.0" height="9" rx="1.5" fill="#008F11" class="bar-grow"/>
-      <text x="480" y="296" text-anchor="end" font-size="11" font-weight="700" fill="#008F11">0.1%</text>
-      <text x="548" y="296" text-anchor="end" font-size="10.5" fill="#8B949E">3.4 KB</text>
+      <text x="480" y="296" text-anchor="end" font-size="11" font-weight="700" fill="#008F11">0.9%</text>
+      <text x="548" y="296" text-anchor="end" font-size="10.5" fill="#8B949E">26.2 KB</text>
     </g>
 
     <!-- Bottom Right: Node Diagnostics -->
@@ -134,10 +134,10 @@
       <text x="858" y="192" text-anchor="end" fill="#00FF41" font-weight="700">Python</text>
 
       <text x="598" y="216" fill="#8B949E">ACTIVE REPO</text>
-      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">yorick0499</text>
+      <text x="858" y="216" text-anchor="end" fill="#D1FFE0">phishguard-ai</text>
 
       <text x="598" y="240" fill="#8B949E">LAST PUSH</text>
-      <text x="858" y="240" text-anchor="end" fill="#FFB000">2026-12-16</text>
+      <text x="858" y="240" text-anchor="end" fill="#FFB000">2026-12-17</text>
 
       <text x="598" y="264" fill="#8B949E">FOLLOWERS</text>
       <text x="858" y="264" text-anchor="end" fill="#58A6FF">2</text>
@@ -146,7 +146,7 @@
       <text x="858" y="288" text-anchor="end" fill="#3FB950">Since 2022</text>
 
       <line x1="598" y1="296" x2="858" y2="296" stroke="#1B3B2B" stroke-width="1"/>
-      <text x="598" y="308" font-size="9.5" fill="#6E7681">LAST EVENT: 2026-12-14 17:41 UTC</text>
+      <text x="598" y="308" font-size="9.5" fill="#6E7681">LAST EVENT: 2026-12-17 18:30 UTC</text>
     </g>
 
     <!-- Scanline Overlay -->
