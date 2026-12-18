@@ -13,6 +13,7 @@
 ```text
 MODULE                        DOMAIN         PRIMARY STACK                     STATUS
 ----------------------------  -------------  --------------------------------  --------
+phishguard-ai                 Sec / AI       FastAPI · ONNX · Next.js · Docker [PROD]
 ore-and-empire                MMO / Web      Django · PostgreSQL · Docker      [ACTIVE]
 feed-agent-ai                 Agentic AI     NVIDIA Nemotron · Supabase        [DEPLOY]
 nba-games-predictor           ML / Sports    XGBoost · scikit-learn · Flask    [MODEL]
@@ -22,6 +23,16 @@ otomoto-bot                   Automation     Playwright · BeautifulSoup4       
 gothic-linux-guide            Linux / Docs   Ubuntu · Proton · GitHub Pages    [LIVE]
 golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    [MOD]
 ```
+
+<details>
+<summary><code>[▸] ./inspect phishguard-ai</code> — Two-Tier Hybrid Phishing URL Detector &amp; Zero-Trust Sandbox</summary>
+
+> **PhishGuard AI** — Production-grade hybrid AI phishing URL detector combining a Platt-calibrated 5-model CPU stack (`ROC-AUC 0.9841`, `F1 0.9280`, `34.08 ms p95`) with deterministic live Layer C enrichment (DNS/RDAP/TLS/IOC), Explainable AI (**TreeSHAP**), and a **6-network Zero-Trust Docker Playwright Sandbox** with a pinned-IP SSRF egress proxy.
+>
+> - **Stack:** `Python 3.12` · `FastAPI (REST + SSE)` · `Next.js 15 / TypeScript` · `LightGBM / XGBoost / CatBoost / ONNX INT8` · `PostgreSQL` · `Redis (Lua RL + ARQ)` · `Playwright` · `Docker`
+> - **Source:** [github.com/Yorick0499/phishguard-ai](https://github.com/Yorick0499/phishguard-ai)
+
+</details>
 
 <details>
 <summary><code>[▸] ./inspect ore-and-empire</code> — Gothic-inspired Text Browser MMORPG</summary>
@@ -112,11 +123,13 @@ golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    
 │   ├── python          # primary — ML, backend, scraping, automation
 │   ├── sql             # PostgreSQL / Supabase relational modeling
 │   ├── bash            # Linux shell scripting & tooling
-│   └── web             # HTML, CSS, JavaScript
+│   └── web             # TypeScript, Next.js, HTML, CSS, JavaScript
 ├── data-science-ml/
 │   ├── xgboost         # gradient boosting & tabular prediction
 │   ├── scikit-learn    # classification, feature pipelines, evaluation
 │   ├── pandas-numpy    # data wrangling & numerical computing
+|   ├── gbdt-stack      # XGBoost, LightGBM, CatBoost & tabular ensembles
+│   ├── onnx-xai        # ONNX Runtime INT8, TreeSHAP & Platt calibration
 │   └── matplotlib      # exploratory visualization
 ├── ai-automation/
 │   ├── nvidia-nemotron # LLM-powered feed analysis & enrichment
@@ -125,12 +138,14 @@ golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    
 │   └── discord-py      # async bot delivery & notifications
 ├── backend-storage/
 │   ├── django-flask    # web apps, REST endpoints, browser MMO engine
-│   ├── postgresql      # Supabase & psycopg production schemas
+│   ├── fastapi-django  # async REST/SSE APIs, Django/Flask web apps
+│   ├── postgresql      # SQLAlchemy async, Supabase & production schemas
+│   ├── redis-arq       # Lua rate limiting, TTL caching & async job queues
 │   └── mongodb         # PyMongo time-series & telemetry logging
 └── linux-ops/
     ├── ubuntu-linux    # daily driver, Proton / Wine gaming & modding
-    ├── docker          # containerized deployments (Gunicorn/WhiteNoise)
-    └── github-actions  # scheduled ETL jobs & CI automation
+    ├── docker          # Zero-Trust multi-network hardening & Nginx OWASP
+    └── github-actions  # CI/CD, Bandit SAST, pip/npm audit & Dependabot
 ```
 
 ---
