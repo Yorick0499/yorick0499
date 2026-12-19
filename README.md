@@ -160,11 +160,11 @@ golden-gate-2                 Game Modding   Gothic II: NotR · Quest Design    
 
 <!-- LOG:START -->
 ```log
-[2026-12-17 22:44] PUSH -> phishguard-ai :: pushed to main @ f2b73df
-[2026-12-17 22:09] PUSH -> phishguard-ai :: pushed to main @ acc444d
-[2026-12-17 20:05] PUSH -> phishguard-ai :: pushed to main @ 667b02f
-[2026-12-17 18:30] NEW  -> phishguard-ai :: created branch 'main'
-[2026-12-14 17:41] PR   -> ore-and-empire :: opened #220 (codex/nk-jewelry-sets)
+[2026-12-19 00:54] ISS  -> NyaBox :: opened #11 ([P2] Config & packaging hardening e…)
+[2026-12-19 00:54] ISS  -> NyaBox :: opened #10 ([P2] Minor web.py & system.py clean…)
+[2026-12-19 00:54] ISS  -> NyaBox :: opened #9 ([P1] Check busy_paths() & sync DB i…)
+[2026-12-19 00:54] ISS  -> NyaBox :: opened #8 ([P1] Escape SQLite LIKE wildcards (…)
+[2026-12-19 00:54] ISS  -> NyaBox :: opened #7 ([P1] Validate ALLOWED_IPS in vpn.sh…)
 ```
 <!-- LOG:END -->
 
